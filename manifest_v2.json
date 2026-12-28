@@ -1,0 +1,77 @@
+{
+  "item": {
+    "id": "com.kern.demo",
+    "restype": "quick_app",
+    "name": "Kern测试",
+    "description": "面向小米手环开发的 Kern 引擎性能测试与功能演示应用，支持处理器、图形、3D、物理和游戏综合跑分，此为免费资源，需配合付费模块「Kern」使用\n\n**核心功能**\n- 处理器、图形、3D、物理、游戏综合五项跑分\n- 分项得分、耗时与帧率显示\n- 成绩二维码导出\n- 实时 3D 场景、触摸旋转视角、帧率显示\n- 流体与刚体物理模拟，支持重力感应和触摸拖动\n- 加速度计与触摸数据显示\n- 节点树与双视图演示\n\n**兼容设备与固件**\n\n购买与安装前请确认手环型号及精确固件版本，并先安装 Kern 模块\n- 小米手环 9 Pro 固件版本：3.1.190\n- 小米手环 10 / NFC 固件版本：3.1.33\n- 小米手环 10 Pro 固件版本：3.101.043\n- 小米手环 11 / NFC 固件版本：4.100.211\n\n不在上述列表中的固件版本暂不支持",
+    "preview": [
+      "media/1_score.webp",
+      "media/2_graphics.webp",
+      "media/3_world.webp",
+      "media/4_physics.webp",
+      "media/5_sensors.webp"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "bandbbs_874728",
+        "bindABAccount": true
+      },
+      {
+        "name": "OrPudding",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "QQ交流群",
+      "url": "https://qm.qq.com/q/q0EuNtN8ac",
+      "icon": "chat"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "0.1.0",
+      "file_name": "downloads/Demo-0.1.0.rpk",
+      "versionCode": 10
+    },
+    "xmb10nfc": {
+      "version": "0.1.0",
+      "file_name": "downloads/Demo-0.1.0.rpk",
+      "versionCode": 10
+    },
+    "xmb10p": {
+      "version": "0.1.0",
+      "file_name": "downloads/Demo-0.1.0.rpk",
+      "versionCode": 10
+    },
+    "xmb11": {
+      "version": "0.1.0",
+      "file_name": "downloads/Demo-0.1.0.rpk",
+      "versionCode": 10
+    },
+    "xmb11nfc": {
+      "version": "0.1.0",
+      "file_name": "downloads/Demo-0.1.0.rpk",
+      "versionCode": 10
+    },
+    "xmb9p": {
+      "version": "0.1.0",
+      "file_name": "downloads/Demo-0.1.0.rpk",
+      "versionCode": 10
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "kern"
+        }
+      ]
+    }
+  }
+}
